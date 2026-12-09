@@ -1,0 +1,9 @@
+\begin{tikzpicture}[->, >=stealth', auto, initial text=]
+  \node[state, initial] (n0) at (0, 0) {q0};
+  \node[state, accepting] (n1) at (3, 0) {q1};
+  \path
+    (n0) edge[loop above] node {b} (n0)
+    (n0) edge[bend left] node {a} (n1)
+    (n1) edge[bend left] node {b} (n0)
+    (n1) edge[loop above] node {a} (n1);
+\end{tikzpicture}

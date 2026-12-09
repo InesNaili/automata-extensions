@@ -1,0 +1,11 @@
+digraph automate {
+    rankdir=LR;
+    debut [shape=point];
+    n0 [label="q0", shape=circle];
+    n1 [label="q1", shape=doublecircle];
+    debut -> n0;
+    n0 -> n0 [label="b"];
+    n0 -> n1 [label="a"];
+    n1 -> n0 [label="b"];
+    n1 -> n1 [label="a"];
+}

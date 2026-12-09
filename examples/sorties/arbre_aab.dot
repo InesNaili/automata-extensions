@@ -1,0 +1,19 @@
+digraph arbre {
+    ordering=out;
+    node [shape=circle];
+    n0 [label="S"];
+    n1 [label="a", shape=plaintext];
+    n2 [label="S"];
+    n3 [label="a", shape=plaintext];
+    n4 [label="S"];
+    n5 [label="b", shape=plaintext];
+    n6 [label="A"];
+    n7 [label="ε", shape=plaintext];
+    n0 -> n1;
+    n0 -> n2;
+    n2 -> n3;
+    n2 -> n4;
+    n4 -> n5;
+    n4 -> n6;
+    n6 -> n7;
+}
