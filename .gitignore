@@ -1,0 +1,19 @@
+# Environnements virtuels
+.venv/
+venv/
+automate-env-*/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Outils
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Fichiers de travail
+*.bak
+sauvegarde*/
