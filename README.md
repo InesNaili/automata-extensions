@@ -450,6 +450,16 @@ Ce projet est publié sous **licence MIT** (fichier [`LICENSE`](LICENSE)).
 
 Il repose sur la bibliothèque [`automata-lib`](https://github.com/caleb531/automata) de **Caleb Evans**, également sous licence MIT, qui n'est jamais modifiée : ce dépôt ne contient que des extensions ajoutées par héritage. Merci à son auteur et à ses contributeurs.
 
+## Vidéo de démonstration
+
+La vidéo de présentation du projet (`NAILI_Ines`) est disponible :
+
+- dans ce dépôt : [`NAILI_Ines.mp4`](NAILI_Ines.mp4)
+- sur YouTube : *([lien à ajouter](https://youtu.be/mNwganjihCU))*
+
+Le notebook utilisé pour la démonstration est [`demo_video.ipynb`](demo_video.ipynb).
+
+
 ## Auteur
 
 Projet réalisé par **NAILI Ines**, L2 MIN, Université Grenoble Alpes (UGA, Valence), 2026.
