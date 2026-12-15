@@ -455,7 +455,7 @@ Il repose sur la bibliothèque [`automata-lib`](https://github.com/caleb531/auto
 La vidéo de présentation du projet (`NAILI_Ines`) est disponible :
 
 - dans ce dépôt : [`NAILI_Ines.mp4`](NAILI_Ines.mp4)
-- sur YouTube : *([lien à ajouter](https://youtu.be/mNwganjihCU))*
+- sur YouTube :https://youtu.be/mNwganjihCU
 
 Le notebook utilisé pour la démonstration est [`demo_video.ipynb`](demo_video.ipynb).
 
