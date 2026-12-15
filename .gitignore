@@ -17,3 +17,5 @@ dist/
 # Fichiers de travail
 *.bak
 sauvegarde*/
+sorties_demo/
+.ipynb_checkpoints/
